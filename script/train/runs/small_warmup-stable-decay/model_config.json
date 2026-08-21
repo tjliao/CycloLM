@@ -1,0 +1,26 @@
+{
+  "model_size": "small",
+  "train_config": {
+    "train": "../../data/processed/CPSea/cpsea_train.tsv",
+    "val": "../../data/processed/CPSea/cpsea_val.tsv",
+    "out": "./runs/small_warmup-stable-decay",
+    "debug_size": null,
+    "model_size": "small",
+    "dropout": 0.1,
+    "epochs": 150,
+    "batch_size": 512,
+    "eval_batch_size": 512,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "lr": 0.0001,
+    "lr_start": 1e-05,
+    "lr_min": 1e-06,
+    "warmup_epochs": 5,
+    "stable_epochs": 120,
+    "mixed_precision": true,
+    "compile": false,
+    "num_workers": 4,
+    "device": "cuda",
+    "seed": 42
+  }
+}

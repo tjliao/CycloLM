@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Model checkpoints — too large for git, distributed via GitHub Release instead
+*.pt
+*.pth
+
+# Backup files produced by data-cleaning scripts (e.g. remove_overlap.py)
+*.bak
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
