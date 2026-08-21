@@ -147,7 +147,7 @@ script/train/runs/small_warmup-stable-decay/best_model.pt
 ```
 
 ```bash
-wget https://github.com/tjliao/CycloLM/releases/download/<TAG>/best_model.pt \
+wget https://github.com/tjliao/CycloLM/releases/download/v1.0/best_model.pt \
   -O script/train/runs/small_warmup-stable-decay/best_model.pt
 ```
 
